@@ -1,4 +1,4 @@
-Welcome to the My-C-notes wiki!
+
 为了交换不同类型的变量的值，我们通过函数重载定义了四个名字相同、参数列表不同的函数，如下所示：
 //交换 int 变量的值
 void Swap(int *a, int *b){
